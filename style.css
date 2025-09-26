@@ -1,0 +1,31 @@
+body {
+  margin: 0; font-family: 'Tahoma', sans-serif;
+  background: #0d0f13; color: white; text-align: center;
+}
+.header { display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 20px; background: #151a20; flex-wrap: wrap; }
+.logo { width: 40px; margin-left: 10px; }
+.search-container input { padding: 5px; border-radius: 5px; border: none; }
+.search-container button { margin-right: 5px; background: #444; color: white;
+  border: none; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+.categories { margin-top: 10px; }
+.tab { margin: 3px; border: none; padding: 5px 12px; border-radius: 8px;
+  cursor: pointer; color: white; }
+.silver { background: gray; } .gold { background: goldenrod; }
+.platinum { background: steelblue; } .expired { background: crimson; }
+.all { background: #333; } .active { filter: brightness(1.3); }
+.btn { margin: 8px; padding: 8px 15px; border: none; border-radius: 5px;
+  cursor: pointer; color: white; }
+.green { background: #2e7d32; } .red { background: #c62828; } .blue { background: #1565c0; }
+.hidden { display: none; }
+.modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center; }
+.modal-content { background: #222; padding: 20px; border-radius: 10px; max-width: 90%; }
+.modal-content input, select { width: 90%; margin: 5px 0; padding: 5px; border: none; border-radius: 5px; }
+.close { float: left; font-size: 20px; cursor: pointer; }
+.card { background: #1c1f26; margin: 10px; padding: 15px; border-radius: 10px;
+  display: inline-block; width: 250px; text-align: center; }
+.card img { width: 100%; max-height: 150px; border-radius: 10px; cursor: pointer; }
+.card.expired { background: #2a1616; }
+.count { margin-top: 5px; font-weight: bold; }
+.no-results { margin: 20px auto; background: #1b2330; padding: 10px; border-radius: 10px; max-width: 400px; }
